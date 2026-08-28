@@ -1,11 +1,9 @@
-* {
+ {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     font-family: Arial, sans-serif;
 } 
-
-
 body {
     background: linear-gradient(135deg, #74ebd5, #9face6);
     display: flex;
